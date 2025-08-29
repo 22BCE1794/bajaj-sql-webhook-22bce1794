@@ -1,0 +1,10 @@
+com\example\autosql\dto\SubmitRequest.class
+com\example\autosql\config\RestConfig.class
+com\example\autosql\dto\WebhookRequest.class
+com\example\autosql\client\WebhookClient.class
+com\example\autosql\entity\Solution.class
+com\example\autosql\dto\WebhookResponse.class
+com\example\autosql\Application.class
+com\example\autosql\runner\AppRunner.class
+com\example\autosql\service\SqlService.class
+com\example\autosql\repo\SolutionRepository.class
